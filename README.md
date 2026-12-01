@@ -4,7 +4,8 @@ This repo has a number of files and presentations used for PDS4 training worksho
 
 - BepiColombo PDS4 training in Tokyo 11-12th February 2026
   - https://github.com/msbentley/pds4_training/releases/tag/tokyo-2026
-- 
+- PDS4 training workshop, ESAC, 14-18 September 2026
+  - https://github.com/msbentley/pds4_training/releases/tag/esac-2026
 
 ## Contents
 
